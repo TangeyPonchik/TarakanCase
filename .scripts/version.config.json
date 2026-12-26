@@ -1,0 +1,44 @@
+{
+  "projectName": "TarakanCase",
+  "packageFile": "package.json",
+  "indexFile": "index.html",
+  "indexVersionRegex": "(<span[^>]*id=\"appVersion\"[^>]*>)[^<]*(</span>)",
+  "versionParam": "v",
+  "cacheBust": {
+    "files": [
+      "index.html",
+      "js/app.js",
+      "js/audio.js",
+      "js/data.js",
+      "js/fx.js",
+      "js/store.js"
+    ]
+  },
+  "backup": {
+    "root": "",
+    "fallbackRoots": [
+      "C:\\Users\\chagi\\Мой диск\\TarakanCase_Backups"
+    ],
+    "skip": [
+      "node_modules",
+      ".scripts/node_modules",
+      ".git",
+      ".env.local",
+      ".env",
+      "TarakanCase_Backups",
+      "backups"
+    ],
+    "cleanup": {
+      "enabled": true,
+      "keepAllDays": 7,
+      "keepDailyDays": 30,
+      "keepWeeklyDays": 365,
+      "keepMonthlyForever": true,
+      "minKeep": 1
+    }
+  },
+  "git": {
+    "enabled": true,
+    "remote": "origin"
+  }
+}

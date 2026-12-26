@@ -3405,6 +3405,12 @@ select:focus-visible,
   font-size: 12px;
   line-height: 1.45;
 }
+.footer-version {
+  color: var(--cyan);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
 
 /* ---------- Модальные окна ---------- */
 
