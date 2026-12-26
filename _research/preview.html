@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TarakanCase — контакт-лист ассетов</title>
+<style>
+:root{--bg:#0b1120;--bg2:#111a2e;--ink:#0d1321;--cream:#fff6e6;--amber:#ff9f1c;--coral:#ff4d4d;--blue:#2f7dff;--muted:#8fa0bf}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#1b2b4d 0,transparent 60%),radial-gradient(900px 500px at 100% 0,#3a1a20 0,transparent 55%),var(--bg);color:#eef3ff;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.45}
+.wrap{max-width:1320px;margin:0 auto;padding:48px 28px 80px}
+.hero .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--amber);font-weight:800}
+.hero h1{font-family:Impact,"Arial Black","Segoe UI",sans-serif;font-size:clamp(42px,7vw,92px);line-height:.95;margin:10px 0 14px;letter-spacing:.5px;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p{max-width:760px;color:#c8d4ea;font-size:17px;margin:0 0 8px}
+.hero .note{font-size:13px;color:var(--muted);max-width:900px}
+.case{margin-top:56px;border-top:2px solid #ffffff14;padding-top:28px}
+.chead{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,#fff6e6 0%,#ffe9c4 100%);color:var(--ink);border-radius:26px;padding:22px 28px;box-shadow:0 24px 60px #00000055}
+.cimg{background:radial-gradient(circle at 50% 60%,#ffd68a 0,#ffb340 45%,#ff8a00 100%);border-radius:20px;padding:14px;display:grid;place-items:center;min-height:170px}
+.cimg img{width:100%;max-width:200px;height:auto;display:block;filter:drop-shadow(0 10px 10px #7a3b0044)}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#a35a00}
+.ctext h2{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(32px,4vw,54px);line-height:1;margin:6px 0 8px;text-transform:uppercase;letter-spacing:.3px}
+.ctext h2 span{color:#b36a00}
+.ctext p{margin:0 0 12px;color:#3d3a35;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#0d1321;color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.chip.price{background:var(--coral)}.chip.gold{background:#8a5a00}
+.group{margin-top:26px}
+.ghead{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#dbe6fa;margin-bottom:12px}
+.ghead em{font-style:normal;opacity:.5;margin-left:2px}.dot{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:4px;box-shadow:0 0 12px currentColor}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.skin{background:var(--cream);color:var(--ink);border-radius:18px;overflow:hidden;position:relative;box-shadow:0 14px 34px #00000055;transition:transform .18s ease,box-shadow .18s ease}
+.skin:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 22px 44px #00000077}
+.skin::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:5px;background:var(--rc)}
+.shot{background:radial-gradient(circle at 50% 70%,#ffffff 0,#fff9ee 55%,#ffe7c4 100%);padding:10px 6px 0;display:grid;place-items:center;aspect-ratio:4/3}
+.shot img{width:100%;height:100%;object-fit:contain;display:block}
+.meta{padding:8px 14px 14px}
+.meta h3{font-size:15px;font-weight:800;margin:0 0 8px;line-height:1.25;min-height:2.5em}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.rar{color:#666;font-weight:600}.row b{font-size:14px;background:var(--ink);color:#fff;border-radius:8px;padding:3px 8px;white-space:nowrap}.row b small{font-weight:500;opacity:.65}
+footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid #ffffff14;padding-top:20px}
+@media(max-width:720px){.chead{grid-template-columns:1fr}.cimg{min-height:130px}.cimg img{max-width:180px}}
+</style></head><body><div class="wrap">
+<div class="hero"><div class="eyebrow">TarakanCase · research artifact</div><h1>Контакт-лист <em>ассетов</em></h1>
+<p>6 кейсов, 84 скина. Все названия, id, редкости и рендеры — из ByMykel/CSGO-API, изображения — официальный Steam CDN (локальные копии в <code>_research/images/</code>).</p>
+<p class="note">Это технический превью-лист для проверки данных, а не финальный дизайн сайта. Белые рендеры Valve показаны на светлых «бумажных» карточках; палитра редкостей — своя (без зелёного и фиолетового).</p></div>
+<section class="case" id="crate-4236">
+    <header class="chead">
+      <div class="cimg"><img src="images/crate-4236.png" alt="Gamma Case"></div>
+      <div class="ctext"><div class="kicker">Кейс 01 · 14 предметов</div><h2>Gamma <span>Case</span></h2><p>Неоновая классика: гамма-свечение и ножи-легенды</p>
+        <div class="chips"><span class="chip price">380 монет</span><span class="chip">5 mil-spec</span><span class="chip">4 restricted</span><span class="chip">2 classified</span><span class="chip">2 covert</span><span class="chip gold">1 rare</span></div></div>
+    </header><div class="group"><div class="ghead"><span class="dot" style="background:#ff4d4d"></span>Covert <em>2</em></div><div class="grid"><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-102a47219b11.png" alt="M4A1-S | Mecha Industries" loading="lazy"></div>
+        <div class="meta"><h3>M4A1-S | Mecha Industries</h3><div class="row"><span class="rar">M4A1-S</span><b>2 900 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-73cc8d5fcd85.png" alt="Glock-18 | Wasteland Rebel" loading="lazy"></div>
+        <div class="meta"><h3>Glock-18 | Wasteland Rebel</h3><div class="row"><span class="rar">Glock-18</span><b>1 500 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ff9f1c"></span>Classified <em>2</em></div><div class="grid"><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-ca4eb6f53d0e.png" alt="M4A4 | Desolate Space" loading="lazy"></div>
+        <div class="meta"><h3>M4A4 | Desolate Space</h3><div class="row"><span class="rar">M4A4</span><b>820 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-9a2cefa49e12.png" alt="SCAR-20 | Bloodsport" loading="lazy"></div>
+        <div class="meta"><h3>SCAR-20 | Bloodsport</h3><div class="row"><span class="rar">SCAR-20</span><b>860 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#3f7dff"></span>Restricted <em>4</em></div><div class="grid"><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-78882aeeb9a7.png" alt="AWP | Phobos" loading="lazy"></div>
+        <div class="meta"><h3>AWP | Phobos</h3><div class="row"><span class="rar">AWP</span><b>95 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-d88fbf7ef8e1.png" alt="AUG | Aristocrat" loading="lazy"></div>
+        <div class="meta"><h3>AUG | Aristocrat</h3><div class="row"><span class="rar">AUG</span><b>115 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-1b8d8987488f.png" alt="R8 Revolver | Reboot" loading="lazy"></div>
+        <div class="meta"><h3>R8 Revolver | Reboot</h3><div class="row"><span class="rar">R8 Revolver</span><b>175 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-33872c48a8e5.png" alt="Sawed-Off | Limelight" loading="lazy"></div>
+        <div class="meta"><h3>Sawed-Off | Limelight</h3><div class="row"><span class="rar">Sawed-Off</span><b>130 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#49b6ff"></span>Mil-Spec <em>5</em></div><div class="grid"><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-f4418cce494a.png" alt="Five-SeveN | Violent Daimyo" loading="lazy"></div>
+        <div class="meta"><h3>Five-SeveN | Violent Daimyo</h3><div class="row"><span class="rar">Five-SeveN</span><b>29 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-5c202c8939b2.png" alt="MAC-10 | Carnivore" loading="lazy"></div>
+        <div class="meta"><h3>MAC-10 | Carnivore</h3><div class="row"><span class="rar">MAC-10</span><b>41 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-6736df07aec5.png" alt="P250 | Iron Clad" loading="lazy"></div>
+        <div class="meta"><h3>P250 | Iron Clad</h3><div class="row"><span class="rar">P250</span><b>34 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-f7201f00d647.png" alt="SG 553 | Aerial" loading="lazy"></div>
+        <div class="meta"><h3>SG 553 | Aerial</h3><div class="row"><span class="rar">SG 553</span><b>48 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-82e19c21d6d0.png" alt="Tec-9 | Ice Cap" loading="lazy"></div>
+        <div class="meta"><h3>Tec-9 | Ice Cap</h3><div class="row"><span class="rar">Tec-9</span><b>40 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ffd166"></span>Rare <em>1</em></div><div class="grid"><article class="skin" data-r="rare" style="--rc:#ffd166">
+        <div class="shot"><img src="images/skin-9af6c8a5a9c1.png" alt="★ Bayonet | Gamma Doppler (Emerald)" loading="lazy"></div>
+        <div class="meta"><h3>★ Bayonet | Gamma Doppler (Emerald)</h3><div class="row"><span class="rar">★ Bayonet</span><b>8 750 <small>монет</small></b></div></div>
+      </article></div></div></section>
+<section class="case" id="crate-4698">
+    <header class="chead">
+      <div class="cimg"><img src="images/crate-4698.png" alt="Fracture Case"></div>
+      <div class="ctext"><div class="kicker">Кейс 02 · 14 предметов</div><h2>Fracture <span>Case</span></h2><p>Разлом реальности: Printstream, Анубис и Номад</p>
+        <div class="chips"><span class="chip price">350 монет</span><span class="chip">5 mil-spec</span><span class="chip">4 restricted</span><span class="chip">2 classified</span><span class="chip">2 covert</span><span class="chip gold">1 rare</span></div></div>
+    </header><div class="group"><div class="ghead"><span class="dot" style="background:#ff4d4d"></span>Covert <em>2</em></div><div class="grid"><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-32a30647e564.png" alt="Desert Eagle | Printstream" loading="lazy"></div>
+        <div class="meta"><h3>Desert Eagle | Printstream</h3><div class="row"><span class="rar">Desert Eagle</span><b>1 750 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-dfd42a079f44.png" alt="AK-47 | Legion of Anubis" loading="lazy"></div>
+        <div class="meta"><h3>AK-47 | Legion of Anubis</h3><div class="row"><span class="rar">AK-47</span><b>1 900 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ff9f1c"></span>Classified <em>2</em></div><div class="grid"><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-1e9229953491.png" alt="M4A4 | Tooth Fairy" loading="lazy"></div>
+        <div class="meta"><h3>M4A4 | Tooth Fairy</h3><div class="row"><span class="rar">M4A4</span><b>510 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-6e390882e9a0.png" alt="Glock-18 | Vogue" loading="lazy"></div>
+        <div class="meta"><h3>Glock-18 | Vogue</h3><div class="row"><span class="rar">Glock-18</span><b>880 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#3f7dff"></span>Restricted <em>4</em></div><div class="grid"><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-0fd1ba0e61e0.png" alt="MAG-7 | Monster Call" loading="lazy"></div>
+        <div class="meta"><h3>MAG-7 | Monster Call</h3><div class="row"><span class="rar">MAG-7</span><b>145 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-609ca5fc7896.png" alt="Tec-9 | Brother" loading="lazy"></div>
+        <div class="meta"><h3>Tec-9 | Brother</h3><div class="row"><span class="rar">Tec-9</span><b>215 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-c16825526581.png" alt="MAC-10 | Allure" loading="lazy"></div>
+        <div class="meta"><h3>MAC-10 | Allure</h3><div class="row"><span class="rar">MAC-10</span><b>85 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-527de8ce168e.png" alt="MP5-SD | Kitbash" loading="lazy"></div>
+        <div class="meta"><h3>MP5-SD | Kitbash</h3><div class="row"><span class="rar">MP5-SD</span><b>215 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#49b6ff"></span>Mil-Spec <em>5</em></div><div class="grid"><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-2c80164190d1.png" alt="Negev | Ultralight" loading="lazy"></div>
+        <div class="meta"><h3>Negev | Ultralight</h3><div class="row"><span class="rar">Negev</span><b>25 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-4bcbe71aa61d.png" alt="SSG 08 | Mainframe 001" loading="lazy"></div>
+        <div class="meta"><h3>SSG 08 | Mainframe 001</h3><div class="row"><span class="rar">SSG 08</span><b>21 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-94b035806a51.png" alt="P250 | Cassette" loading="lazy"></div>
+        <div class="meta"><h3>P250 | Cassette</h3><div class="row"><span class="rar">P250</span><b>31 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-7e9cf6e60b9f.png" alt="P90 | Freight" loading="lazy"></div>
+        <div class="meta"><h3>P90 | Freight</h3><div class="row"><span class="rar">P90</span><b>43 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-aba458e888aa.png" alt="PP-Bizon | Runic" loading="lazy"></div>
+        <div class="meta"><h3>PP-Bizon | Runic</h3><div class="row"><span class="rar">PP-Bizon</span><b>30 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ffd166"></span>Rare <em>1</em></div><div class="grid"><article class="skin" data-r="rare" style="--rc:#ffd166">
+        <div class="shot"><img src="images/skin-47d49e017564.png" alt="★ Nomad Knife | Fade" loading="lazy"></div>
+        <div class="meta"><h3>★ Nomad Knife | Fade</h3><div class="row"><span class="rar">★ Nomad Knife</span><b>10 000 <small>монет</small></b></div></div>
+      </article></div></div></section>
+<section class="case" id="crate-4818">
+    <header class="chead">
+      <div class="cimg"><img src="images/crate-4818.png" alt="Dreams &amp; Nightmares Case"></div>
+      <div class="ctext"><div class="kicker">Кейс 03 · 14 предметов</div><h2>Dreams &amp; Nightmares <span>Case</span></h2><p>Сны и кошмары: Nightwish, Светлячок и Боуи</p>
+        <div class="chips"><span class="chip price">370 монет</span><span class="chip">5 mil-spec</span><span class="chip">4 restricted</span><span class="chip">2 classified</span><span class="chip">2 covert</span><span class="chip gold">1 rare</span></div></div>
+    </header><div class="group"><div class="ghead"><span class="dot" style="background:#ff4d4d"></span>Covert <em>2</em></div><div class="grid"><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-405f5570d1f6.png" alt="AK-47 | Nightwish" loading="lazy"></div>
+        <div class="meta"><h3>AK-47 | Nightwish</h3><div class="row"><span class="rar">AK-47</span><b>2 950 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-feae180c4968.png" alt="MP9 | Starlight Protector" loading="lazy"></div>
+        <div class="meta"><h3>MP9 | Starlight Protector</h3><div class="row"><span class="rar">MP9</span><b>2 300 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ff9f1c"></span>Classified <em>2</em></div><div class="grid"><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-53e4dc76b3e5.png" alt="Dual Berettas | Melondrama" loading="lazy"></div>
+        <div class="meta"><h3>Dual Berettas | Melondrama</h3><div class="row"><span class="rar">Dual Berettas</span><b>490 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-c1ded03e3025.png" alt="FAMAS | Rapid Eye Movement" loading="lazy"></div>
+        <div class="meta"><h3>FAMAS | Rapid Eye Movement</h3><div class="row"><span class="rar">FAMAS</span><b>780 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#3f7dff"></span>Restricted <em>4</em></div><div class="grid"><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-ec2dd0814c74.png" alt="M4A1-S | Night Terror" loading="lazy"></div>
+        <div class="meta"><h3>M4A1-S | Night Terror</h3><div class="row"><span class="rar">M4A1-S</span><b>105 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-f3392bb443bc.png" alt="USP-S | Ticket to Hell" loading="lazy"></div>
+        <div class="meta"><h3>USP-S | Ticket to Hell</h3><div class="row"><span class="rar">USP-S</span><b>130 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-10f8a820b8dc.png" alt="PP-Bizon | Space Cat" loading="lazy"></div>
+        <div class="meta"><h3>PP-Bizon | Space Cat</h3><div class="row"><span class="rar">PP-Bizon</span><b>145 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-5f6eb8a4271e.png" alt="XM1014 | Zombie Offensive" loading="lazy"></div>
+        <div class="meta"><h3>XM1014 | Zombie Offensive</h3><div class="row"><span class="rar">XM1014</span><b>110 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#49b6ff"></span>Mil-Spec <em>5</em></div><div class="grid"><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-ee6dee51b1f5.png" alt="Five-SeveN | Scrawl" loading="lazy"></div>
+        <div class="meta"><h3>Five-SeveN | Scrawl</h3><div class="row"><span class="rar">Five-SeveN</span><b>27 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-7b9cc6bc31ef.png" alt="MAC-10 | Ensnared" loading="lazy"></div>
+        <div class="meta"><h3>MAC-10 | Ensnared</h3><div class="row"><span class="rar">MAC-10</span><b>49 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-c8ccc993ef98.png" alt="MAG-7 | Foresight" loading="lazy"></div>
+        <div class="meta"><h3>MAG-7 | Foresight</h3><div class="row"><span class="rar">MAG-7</span><b>34 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-2c6b935bb4eb.png" alt="SCAR-20 | Poultrygeist" loading="lazy"></div>
+        <div class="meta"><h3>SCAR-20 | Poultrygeist</h3><div class="row"><span class="rar">SCAR-20</span><b>43 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-3da25779ee2d.png" alt="Sawed-Off | Spirit Board" loading="lazy"></div>
+        <div class="meta"><h3>Sawed-Off | Spirit Board</h3><div class="row"><span class="rar">Sawed-Off</span><b>39 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ffd166"></span>Rare <em>1</em></div><div class="grid"><article class="skin" data-r="rare" style="--rc:#ffd166">
+        <div class="shot"><img src="images/skin-bd871a344e30.png" alt="★ Bowie Knife | Gamma Doppler (Emerald)" loading="lazy"></div>
+        <div class="meta"><h3>★ Bowie Knife | Gamma Doppler (Emerald)</h3><div class="row"><span class="rar">★ Bowie Knife</span><b>9 250 <small>монет</small></b></div></div>
+      </article></div></div></section>
+<section class="case" id="crate-4880">
+    <header class="chead">
+      <div class="cimg"><img src="images/crate-4880.png" alt="Revolution Case"></div>
+      <div class="ctext"><div class="kicker">Кейс 04 · 14 предметов</div><h2>Revolution <span>Case</span></h2><p>Революция стиля: Темукау, Хедшот и King Snake</p>
+        <div class="chips"><span class="chip price">390 монет</span><span class="chip">5 mil-spec</span><span class="chip">4 restricted</span><span class="chip">2 classified</span><span class="chip">2 covert</span><span class="chip gold">1 rare</span></div></div>
+    </header><div class="group"><div class="ghead"><span class="dot" style="background:#ff4d4d"></span>Covert <em>2</em></div><div class="grid"><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-1aba3ea9ecc5.png" alt="M4A4 | Temukau" loading="lazy"></div>
+        <div class="meta"><h3>M4A4 | Temukau</h3><div class="row"><span class="rar">M4A4</span><b>2 350 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-1f95db2031e4.png" alt="AK-47 | Head Shot" loading="lazy"></div>
+        <div class="meta"><h3>AK-47 | Head Shot</h3><div class="row"><span class="rar">AK-47</span><b>2 250 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ff9f1c"></span>Classified <em>2</em></div><div class="grid"><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-d42f9ca97ef6.png" alt="AWP | Duality" loading="lazy"></div>
+        <div class="meta"><h3>AWP | Duality</h3><div class="row"><span class="rar">AWP</span><b>850 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-f04de3b20f62.png" alt="UMP-45 | Wild Child" loading="lazy"></div>
+        <div class="meta"><h3>UMP-45 | Wild Child</h3><div class="row"><span class="rar">UMP-45</span><b>810 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#3f7dff"></span>Restricted <em>4</em></div><div class="grid"><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-e4cd5a266934.png" alt="M4A1-S | Emphorosaur-S" loading="lazy"></div>
+        <div class="meta"><h3>M4A1-S | Emphorosaur-S</h3><div class="row"><span class="rar">M4A1-S</span><b>105 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-99526dbb85e6.png" alt="Glock-18 | Umbral Rabbit" loading="lazy"></div>
+        <div class="meta"><h3>Glock-18 | Umbral Rabbit</h3><div class="row"><span class="rar">Glock-18</span><b>120 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-7815c7fae965.png" alt="MAC-10 | Sakkaku" loading="lazy"></div>
+        <div class="meta"><h3>MAC-10 | Sakkaku</h3><div class="row"><span class="rar">MAC-10</span><b>165 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-2e0afbc14204.png" alt="P90 | Neoqueen" loading="lazy"></div>
+        <div class="meta"><h3>P90 | Neoqueen</h3><div class="row"><span class="rar">P90</span><b>160 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#49b6ff"></span>Mil-Spec <em>5</em></div><div class="grid"><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-e6a7543c4187.png" alt="MAG-7 | Insomnia" loading="lazy"></div>
+        <div class="meta"><h3>MAG-7 | Insomnia</h3><div class="row"><span class="rar">MAG-7</span><b>49 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-2f564d56b7ff.png" alt="MP9 | Featherweight" loading="lazy"></div>
+        <div class="meta"><h3>MP9 | Featherweight</h3><div class="row"><span class="rar">MP9</span><b>51 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-db200bb3a1ef.png" alt="P250 | Re.built" loading="lazy"></div>
+        <div class="meta"><h3>P250 | Re.built</h3><div class="row"><span class="rar">P250</span><b>32 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-79472cd37595.png" alt="SG 553 | Cyberforce" loading="lazy"></div>
+        <div class="meta"><h3>SG 553 | Cyberforce</h3><div class="row"><span class="rar">SG 553</span><b>22 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-e5141cf036fa.png" alt="Tec-9 | Rebel" loading="lazy"></div>
+        <div class="meta"><h3>Tec-9 | Rebel</h3><div class="row"><span class="rar">Tec-9</span><b>45 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ffd166"></span>Rare <em>1</em></div><div class="grid"><article class="skin" data-r="rare" style="--rc:#ffd166">
+        <div class="shot"><img src="images/skin-ead101bfb2c9.png" alt="★ Driver Gloves | King Snake" loading="lazy"></div>
+        <div class="meta"><h3>★ Driver Gloves | King Snake</h3><div class="row"><span class="rar">★ Driver Gloves</span><b>10 000 <small>монет</small></b></div></div>
+      </article></div></div></section>
+<section class="case" id="crate-4904">
+    <header class="chead">
+      <div class="cimg"><img src="images/crate-4904.png" alt="Kilowatt Case"></div>
+      <div class="ctext"><div class="kicker">Кейс 05 · 14 предметов</div><h2>Kilowatt <span>Case</span></h2><p>Киловатт адреналина: Chrome Cannon, Inheritance, Кукри</p>
+        <div class="chips"><span class="chip price">400 монет</span><span class="chip">5 mil-spec</span><span class="chip">4 restricted</span><span class="chip">2 classified</span><span class="chip">2 covert</span><span class="chip gold">1 rare</span></div></div>
+    </header><div class="group"><div class="ghead"><span class="dot" style="background:#ff4d4d"></span>Covert <em>2</em></div><div class="grid"><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-b986a2456e28.png" alt="AWP | Chrome Cannon" loading="lazy"></div>
+        <div class="meta"><h3>AWP | Chrome Cannon</h3><div class="row"><span class="rar">AWP</span><b>2 550 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-82dc98e09ba6.png" alt="AK-47 | Inheritance" loading="lazy"></div>
+        <div class="meta"><h3>AK-47 | Inheritance</h3><div class="row"><span class="rar">AK-47</span><b>2 800 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ff9f1c"></span>Classified <em>2</em></div><div class="grid"><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-63c1d72b8501.png" alt="M4A1-S | Black Lotus" loading="lazy"></div>
+        <div class="meta"><h3>M4A1-S | Black Lotus</h3><div class="row"><span class="rar">M4A1-S</span><b>840 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-803657465fa6.png" alt="USP-S | Jawbreaker" loading="lazy"></div>
+        <div class="meta"><h3>USP-S | Jawbreaker</h3><div class="row"><span class="rar">USP-S</span><b>630 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#3f7dff"></span>Restricted <em>4</em></div><div class="grid"><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-2c04c0201892.png" alt="Glock-18 | Block-18" loading="lazy"></div>
+        <div class="meta"><h3>Glock-18 | Block-18</h3><div class="row"><span class="rar">Glock-18</span><b>80 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-0e160542d6d4.png" alt="M4A4 | Etch Lord" loading="lazy"></div>
+        <div class="meta"><h3>M4A4 | Etch Lord</h3><div class="row"><span class="rar">M4A4</span><b>180 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-204c9ef36369.png" alt="Five-SeveN | Hybrid" loading="lazy"></div>
+        <div class="meta"><h3>Five-SeveN | Hybrid</h3><div class="row"><span class="rar">Five-SeveN</span><b>150 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-48f9126df040.png" alt="MP7 | Just Smile" loading="lazy"></div>
+        <div class="meta"><h3>MP7 | Just Smile</h3><div class="row"><span class="rar">MP7</span><b>105 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#49b6ff"></span>Mil-Spec <em>5</em></div><div class="grid"><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-8d6879f0a2bc.png" alt="Dual Berettas | Hideout" loading="lazy"></div>
+        <div class="meta"><h3>Dual Berettas | Hideout</h3><div class="row"><span class="rar">Dual Berettas</span><b>24 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-543d85d8ca60.png" alt="MAC-10 | Light Box" loading="lazy"></div>
+        <div class="meta"><h3>MAC-10 | Light Box</h3><div class="row"><span class="rar">MAC-10</span><b>38 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-c176fd51f6b9.png" alt="SSG 08 | Dezastre" loading="lazy"></div>
+        <div class="meta"><h3>SSG 08 | Dezastre</h3><div class="row"><span class="rar">SSG 08</span><b>24 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-806137e84f73.png" alt="UMP-45 | Motorized" loading="lazy"></div>
+        <div class="meta"><h3>UMP-45 | Motorized</h3><div class="row"><span class="rar">UMP-45</span><b>49 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-8c2ae17ac090.png" alt="XM1014 | Irezumi" loading="lazy"></div>
+        <div class="meta"><h3>XM1014 | Irezumi</h3><div class="row"><span class="rar">XM1014</span><b>51 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ffd166"></span>Rare <em>1</em></div><div class="grid"><article class="skin" data-r="rare" style="--rc:#ffd166">
+        <div class="shot"><img src="images/skin-6dbefc59c1b9.png" alt="★ Kukri Knife | Fade" loading="lazy"></div>
+        <div class="meta"><h3>★ Kukri Knife | Fade</h3><div class="row"><span class="rar">★ Kukri Knife</span><b>17 750 <small>монет</small></b></div></div>
+      </article></div></div></section>
+<section class="case" id="crate-4846">
+    <header class="chead">
+      <div class="cimg"><img src="images/crate-4846.png" alt="Recoil Case"></div>
+      <div class="ctext"><div class="kicker">Кейс 06 · 14 предметов</div><h2>Recoil <span>Case</span></h2><p>Отдача в крайность: Printstream, Ice Coaled, Snow Leopard</p>
+        <div class="chips"><span class="chip price">330 монет</span><span class="chip">5 mil-spec</span><span class="chip">4 restricted</span><span class="chip">2 classified</span><span class="chip">2 covert</span><span class="chip gold">1 rare</span></div></div>
+    </header><div class="group"><div class="ghead"><span class="dot" style="background:#ff4d4d"></span>Covert <em>2</em></div><div class="grid"><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-be37abed2b4d.png" alt="USP-S | Printstream" loading="lazy"></div>
+        <div class="meta"><h3>USP-S | Printstream</h3><div class="row"><span class="rar">USP-S</span><b>3 000 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="covert" style="--rc:#ff4d4d">
+        <div class="shot"><img src="images/skin-3a4cc2c7a86f.png" alt="AWP | Chromatic Aberration" loading="lazy"></div>
+        <div class="meta"><h3>AWP | Chromatic Aberration</h3><div class="row"><span class="rar">AWP</span><b>1 600 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ff9f1c"></span>Classified <em>2</em></div><div class="grid"><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-f10cd3871578.png" alt="AK-47 | Ice Coaled" loading="lazy"></div>
+        <div class="meta"><h3>AK-47 | Ice Coaled</h3><div class="row"><span class="rar">AK-47</span><b>660 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="classified" style="--rc:#ff9f1c">
+        <div class="shot"><img src="images/skin-5f1071439b89.png" alt="P250 | Visions" loading="lazy"></div>
+        <div class="meta"><h3>P250 | Visions</h3><div class="row"><span class="rar">P250</span><b>450 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#3f7dff"></span>Restricted <em>4</em></div><div class="grid"><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-ab0f49fac59d.png" alt="R8 Revolver | Crazy 8" loading="lazy"></div>
+        <div class="meta"><h3>R8 Revolver | Crazy 8</h3><div class="row"><span class="rar">R8 Revolver</span><b>100 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-9acc418fe0ad.png" alt="SG 553 | Dragon Tech" loading="lazy"></div>
+        <div class="meta"><h3>SG 553 | Dragon Tech</h3><div class="row"><span class="rar">SG 553</span><b>150 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-e2b145a9faa7.png" alt="P90 | Vent Rush" loading="lazy"></div>
+        <div class="meta"><h3>P90 | Vent Rush</h3><div class="row"><span class="rar">P90</span><b>90 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="restricted" style="--rc:#3f7dff">
+        <div class="shot"><img src="images/skin-459ac0342b48.png" alt="Dual Berettas | Flora Carnivora" loading="lazy"></div>
+        <div class="meta"><h3>Dual Berettas | Flora Carnivora</h3><div class="row"><span class="rar">Dual Berettas</span><b>85 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#49b6ff"></span>Mil-Spec <em>5</em></div><div class="grid"><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-14669f15615e.png" alt="FAMAS | Meow 36" loading="lazy"></div>
+        <div class="meta"><h3>FAMAS | Meow 36</h3><div class="row"><span class="rar">FAMAS</span><b>44 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-8300d759e7a9.png" alt="Galil AR | Destroyer" loading="lazy"></div>
+        <div class="meta"><h3>Galil AR | Destroyer</h3><div class="row"><span class="rar">Galil AR</span><b>22 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-35998e06d00e.png" alt="M4A4 | Poly Mag" loading="lazy"></div>
+        <div class="meta"><h3>M4A4 | Poly Mag</h3><div class="row"><span class="rar">M4A4</span><b>49 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-cf8d25d8a85c.png" alt="MAC-10 | Monkeyflage" loading="lazy"></div>
+        <div class="meta"><h3>MAC-10 | Monkeyflage</h3><div class="row"><span class="rar">MAC-10</span><b>22 <small>монет</small></b></div></div>
+      </article><article class="skin" data-r="milspec" style="--rc:#49b6ff">
+        <div class="shot"><img src="images/skin-de854ad43079.png" alt="UMP-45 | Roadblock" loading="lazy"></div>
+        <div class="meta"><h3>UMP-45 | Roadblock</h3><div class="row"><span class="rar">UMP-45</span><b>33 <small>монет</small></b></div></div>
+      </article></div></div><div class="group"><div class="ghead"><span class="dot" style="background:#ffd166"></span>Rare <em>1</em></div><div class="grid"><article class="skin" data-r="rare" style="--rc:#ffd166">
+        <div class="shot"><img src="images/skin-30ad2640a228.png" alt="★ Driver Gloves | Snow Leopard" loading="lazy"></div>
+        <div class="meta"><h3>★ Driver Gloves | Snow Leopard</h3><div class="row"><span class="rar">★ Driver Gloves</span><b>9 250 <small>монет</small></b></div></div>
+      </article></div></div></section>
+<footer>Fan-made research artifact · Not affiliated with Valve · Data &amp; renders: ByMykel/CSGO-API (MIT), game content © Valve Corporation · Монеты TarakanCase — условная игровая валюта.</footer>
+</div></body></html>

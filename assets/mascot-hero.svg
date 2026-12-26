@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="rockyTitle rockyDesc">
+  <title id="rockyTitle">Рокки — таракан-рокер TarakanCase</title>
+  <desc id="rockyDesc">Оранжевый таракан-рокер Рокки в наушниках, с цепочкой-«T» на шее, козырной улыбкой и поднятой рукой «рок-он».</desc>
+  <defs>
+    <!-- ── Градиенты ─────────────────────────────────────────── -->
+    <linearGradient id="shellGrad" x1="220" y1="280" x2="430" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFBB4D"/>
+      <stop offset="0.42" stop-color="#FF8A1F"/>
+      <stop offset="1" stop-color="#E5600A"/>
+    </linearGradient>
+    <radialGradient id="shellShade" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#B84305" stop-opacity="0.8"/>
+      <stop offset="0.65" stop-color="#B84305" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#B84305" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="headGrad" x1="250" y1="140" x2="400" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#35598C"/>
+      <stop offset="0.45" stop-color="#1E355B"/>
+      <stop offset="1" stop-color="#12213B"/>
+    </linearGradient>
+    <linearGradient id="jacketGrad" x1="200" y1="320" x2="440" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C4B7E"/>
+      <stop offset="0.5" stop-color="#1D3459"/>
+      <stop offset="1" stop-color="#12233F"/>
+    </linearGradient>
+    <linearGradient id="sleeveGradL" x1="130" y1="360" x2="210" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#31558C"/>
+      <stop offset="1" stop-color="#182C4C"/>
+    </linearGradient>
+    <linearGradient id="sleeveGradR" x1="450" y1="356" x2="526" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#31558C"/>
+      <stop offset="1" stop-color="#182C4C"/>
+    </linearGradient>
+    <linearGradient id="creamGrad" x1="250" y1="266" x2="390" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF8E8"/>
+      <stop offset="0.6" stop-color="#FFEFD2"/>
+      <stop offset="1" stop-color="#EFD5AA"/>
+    </linearGradient>
+    <linearGradient id="eyeGrad" x1="250" y1="172" x2="280" y2="242" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFAF0"/>
+      <stop offset="0.65" stop-color="#FFF1D6"/>
+      <stop offset="1" stop-color="#EBCF9F"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="294" y1="392" x2="352" y2="462" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE795"/>
+      <stop offset="0.5" stop-color="#FFC24B"/>
+      <stop offset="1" stop-color="#E0911B"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C7FCFF"/>
+      <stop offset="0.45" stop-color="#43E4F6"/>
+      <stop offset="1" stop-color="#12A6C2"/>
+    </linearGradient>
+    <linearGradient id="bandGrad" x1="200" y1="110" x2="440" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC15A"/>
+      <stop offset="0.5" stop-color="#FF9F1C"/>
+      <stop offset="1" stop-color="#F07E0C"/>
+    </linearGradient>
+    <linearGradient id="antL" x1="282" y1="140" x2="54" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E365C"/>
+      <stop offset="0.55" stop-color="#235678"/>
+      <stop offset="0.82" stop-color="#2FDCF2"/>
+      <stop offset="1" stop-color="#C7FCFF"/>
+    </linearGradient>
+    <linearGradient id="antR" x1="358" y1="140" x2="586" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E365C"/>
+      <stop offset="0.55" stop-color="#235678"/>
+      <stop offset="0.82" stop-color="#2FDCF2"/>
+      <stop offset="1" stop-color="#C7FCFF"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2FDCF2" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#2F7DFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2F7DFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cupGlow" cx="0.42" cy="0.38" r="0.62">
+      <stop offset="0" stop-color="#E4FEFF"/>
+      <stop offset="0.45" stop-color="#46E5F7"/>
+      <stop offset="1" stop-color="#0E9CB8"/>
+    </radialGradient>
+
+    <!-- ── Фильтры ───────────────────────────────────────────── -->
+    <filter id="glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#04070E" flood-opacity="0.38"/>
+    </filter>
+
+    <!-- ── Обтравочный контур панциря ───────────────────────── -->
+    <clipPath id="shellClip">
+      <path d="M 320 268 C 368 260 426 282 448 330 C 468 375 460 440 444 492 C 430 538 398 580 356 598 C 344 603 332 606 320 606 C 308 606 296 603 284 598 C 242 580 210 538 196 492 C 180 440 172 375 192 330 C 214 282 272 260 320 268 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ── Мягкое свечение позади персонажа ───────────────────── -->
+  <ellipse cx="320" cy="330" rx="300" ry="305" fill="url(#halo)"/>
+  <ellipse cx="320" cy="610" rx="168" ry="13" fill="#04070E" opacity="0.38"/>
+
+  <g id="rocky">
+    <!-- ── УСЫ (позади головы) ─────────────────────────────── -->
+    <g id="antennae" fill="none" stroke-linecap="round">
+      <path d="M 282 140 C 252 100 200 66 138 48 C 108 40 80 38 62 46 C 50 52 46 64 54 72" stroke="#060B16" stroke-width="19"/>
+      <path d="M 282 140 C 252 100 200 66 138 48 C 108 40 80 38 62 46 C 50 52 46 64 54 72" stroke="url(#antL)" stroke-width="10"/>
+      <path d="M 358 140 C 388 100 440 66 502 48 C 532 40 560 38 578 46 C 590 52 594 64 586 72" stroke="#060B16" stroke-width="19"/>
+      <path d="M 358 140 C 388 100 440 66 502 48 C 532 40 560 38 578 46 C 590 52 594 64 586 72" stroke="url(#antR)" stroke-width="10"/>
+      <!-- тонкие блики на усиках -->
+      <path d="M 258 110 C 228 82 190 62 150 51" stroke="#6FA6D8" stroke-width="2.6" opacity="0.55"/>
+      <path d="M 382 110 C 412 82 450 62 490 51" stroke="#6FA6D8" stroke-width="2.6" opacity="0.55"/>
+      <!-- светящиеся кончики -->
+      <circle cx="54" cy="72" r="17" fill="#2FDCF2" opacity="0.55" filter="url(#glow)"/>
+      <circle cx="586" cy="72" r="17" fill="#2FDCF2" opacity="0.55" filter="url(#glow)"/>
+      <circle cx="54" cy="72" r="10" fill="#A8F8FF"/>
+      <circle cx="586" cy="72" r="10" fill="#A8F8FF"/>
+      <circle cx="51" cy="69" r="3.4" fill="#FFFFFF"/>
+      <circle cx="583" cy="69" r="3.4" fill="#FFFFFF"/>
+    </g>
+
+    <!-- ── ДУГА НАУШНИКОВ (позади головы) ───────────────────── -->
+    <g id="headband" fill="none" stroke-linecap="round">
+      <path d="M 200 200 C 208 82 432 82 440 200" stroke="#060B16" stroke-width="29"/>
+      <path d="M 200 200 C 208 82 432 82 440 200" stroke="url(#bandGrad)" stroke-width="17"/>
+      <path d="M 212 178 C 222 104 418 104 428 178" stroke="#FFE0A6" stroke-width="4.5" opacity="0.8"/>
+    </g>
+
+    <!-- ── ПАНЦИРЬ ──────────────────────────────────────────── -->
+    <g id="shell">
+      <path d="M 320 268 C 368 260 426 282 448 330 C 468 375 460 440 444 492 C 430 538 398 580 356 598 C 344 603 332 606 320 606 C 308 606 296 603 284 598 C 242 580 210 538 196 492 C 180 440 172 375 192 330 C 214 282 272 260 320 268 Z" fill="url(#shellGrad)" stroke="#060B16" stroke-width="11" stroke-linejoin="round"/>
+      <g clip-path="url(#shellClip)">
+        <!-- глубокая тень справа-снизу -->
+        <ellipse cx="404" cy="530" rx="140" ry="150" fill="url(#shellShade)"/>
+        <ellipse cx="196" cy="470" rx="70" ry="130" fill="#C24A05" opacity="0.22"/>
+        <!-- верхний блик -->
+        <ellipse cx="250" cy="328" rx="88" ry="46" transform="rotate(-24 250 328)" fill="#FFDE9E" opacity="0.55"/>
+        <!-- сегменты: тёмные швы -->
+        <path d="M 164 384 C 236 438 404 438 476 384" fill="none" stroke="#060B16" stroke-width="9" stroke-linecap="round"/>
+        <path d="M 176 458 C 244 514 396 514 464 458" fill="none" stroke="#060B16" stroke-width="9" stroke-linecap="round"/>
+        <path d="M 202 532 C 258 577 382 577 438 532" fill="none" stroke="#060B16" stroke-width="9" stroke-linecap="round"/>
+        <!-- световые кромки под швами -->
+        <path d="M 178 404 C 246 450 394 450 462 404" fill="none" stroke="#FFD27A" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 190 478 C 252 524 388 524 450 478" fill="none" stroke="#FFD27A" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+        <path d="M 216 550 C 264 586 378 586 424 550" fill="none" stroke="#FFD27A" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+        <!-- глянцевые мазки -->
+        <path d="M 212 348 C 224 318 250 298 290 286" fill="none" stroke="#FFF0CC" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+        <path d="M 204 382 C 206 370 210 360 216 350" fill="none" stroke="#FFF0CC" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+        <path d="M 196 470 C 198 462 202 454 206 446" fill="none" stroke="#FFC46B" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+        <!-- мелкие крапинки -->
+        <circle cx="404" cy="352" r="5" fill="#D9570A" opacity="0.55"/>
+        <circle cx="420" cy="372" r="3.4" fill="#D9570A" opacity="0.5"/>
+        <circle cx="286" cy="566" r="4.6" fill="#D9570A" opacity="0.5"/>
+        <circle cx="310" cy="578" r="3" fill="#D9570A" opacity="0.45"/>
+      </g>
+    </g>
+
+    <!-- ── КУРТКА (борта) ───────────────────────────────────── -->
+    <g id="jacket">
+      <path d="M 276 306 C 236 306 196 326 180 366 C 160 418 178 490 208 542 C 222 566 246 584 268 594 C 256 548 250 480 262 420 C 270 380 286 344 302 322 Z" fill="url(#jacketGrad)" stroke="#060B16" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M 364 306 C 404 306 444 326 460 366 C 480 418 462 490 432 542 C 418 566 394 584 372 594 C 384 548 390 480 378 420 C 370 380 354 344 338 322 Z" fill="url(#jacketGrad)" stroke="#060B16" stroke-width="10" stroke-linejoin="round"/>
+      <!-- блики на плечах -->
+      <path d="M 196 364 C 190 378 186 392 182 410" fill="none" stroke="#6C9AD0" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+      <path d="M 444 364 C 450 378 454 392 458 410" fill="none" stroke="#6C9AD0" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+      <!-- кремовые лацканы -->
+      <path d="M 298 326 C 284 356 270 394 263 432 C 254 485 260 545 272 588" fill="none" stroke="#060B16" stroke-width="22" stroke-linecap="round"/>
+      <path d="M 298 326 C 284 356 270 394 263 432 C 254 485 260 545 272 588" fill="none" stroke="#FFEFD2" stroke-width="12" stroke-linecap="round"/>
+      <path d="M 342 326 C 356 356 370 394 377 432 C 386 485 380 545 368 588" fill="none" stroke="#060B16" stroke-width="22" stroke-linecap="round"/>
+      <path d="M 342 326 C 356 356 370 394 377 432 C 386 485 380 545 368 588" fill="none" stroke="#FFEFD2" stroke-width="12" stroke-linecap="round"/>
+      <!-- циановые молнии-застёжки -->
+      <path d="M 186 430 L 226 452 L 218 462 L 240 474" fill="none" stroke="#060B16" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 186 430 L 226 452 L 218 462 L 240 474" fill="none" stroke="#2FDCF2" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 454 430 L 414 452 L 422 462 L 400 474" fill="none" stroke="#060B16" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 454 430 L 414 452 L 422 462 L 400 474" fill="none" stroke="#2FDCF2" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- значки-звёзды на правом борте -->
+      <path d="M 424 372 Q 424 388 440 388 Q 424 388 424 404 Q 424 388 408 388 Q 424 388 424 372 Z" fill="#FFC24B" stroke="#060B16" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="446" cy="410" r="5.5" fill="#2FDCF2" stroke="#060B16" stroke-width="4"/>
+    </g>
+
+    <!-- ── ЦЕПОЧКА С ПОДВЕСКОЙ «T» ─────────────────────────── -->
+    <g id="chain">
+      <g fill="none" stroke-linecap="round">
+        <path d="M 268 318 C 278 350 296 378 318 394" stroke="#060B16" stroke-width="14" stroke-dasharray="0.1 12"/>
+        <path d="M 268 318 C 278 350 296 378 318 394" stroke="#FFC24B" stroke-width="8" stroke-dasharray="0.1 12"/>
+        <path d="M 376 318 C 366 350 348 378 326 394" stroke="#060B16" stroke-width="14" stroke-dasharray="0.1 12"/>
+        <path d="M 376 318 C 366 350 348 378 326 394" stroke="#FFC24B" stroke-width="8" stroke-dasharray="0.1 12"/>
+      </g>
+      <g transform="translate(322 428)">
+        <rect x="-33" y="-33" width="66" height="66" rx="14" transform="rotate(45)" fill="url(#goldGrad)" stroke="#060B16" stroke-width="10"/>
+        <rect x="-24" y="-24" width="48" height="48" rx="9" transform="rotate(45)" fill="none" stroke="#C7750C" stroke-width="3.5" opacity="0.85"/>
+        <path d="M -15 -13 H 15 M 0 -13 V 17" fill="none" stroke="#060B16" stroke-width="11" stroke-linecap="round"/>
+        <path d="M -15 -13 H 15" fill="none" stroke="#FF7A1A" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+        <circle cx="-21" cy="-25" r="4.5" fill="#FFF6D8" opacity="0.9"/>
+      </g>
+    </g>
+
+    <!-- ── КРЕМОВЫЙ МЕХОВОЙ ВОРОТНИК ───────────────────────── -->
+    <g id="collar">
+      <path d="M 224 304 C 222 280 246 262 270 270 C 276 250 306 244 322 260 C 340 244 368 250 374 270 C 398 262 422 280 420 304 C 428 314 424 327 412 332 C 408 345 390 351 376 342 C 362 355 338 357 322 350 C 306 357 282 355 268 342 C 254 351 236 345 232 332 C 220 327 216 314 224 304 Z" fill="url(#creamGrad)" stroke="#060B16" stroke-width="10" stroke-linejoin="round"/>
+      <g fill="none" stroke="#D2A878" stroke-width="5" stroke-linecap="round">
+        <path d="M 244 292 q 6 9 2 19"/>
+        <path d="M 288 274 q 8 8 4 17"/>
+        <path d="M 330 282 q 8 8 3 17"/>
+        <path d="M 380 278 q 7 9 2 18"/>
+        <path d="M 404 300 q 4 10 -2 20"/>
+        <path d="M 256 326 q 8 2 12 8"/>
+        <path d="M 384 326 q -8 2 -12 8"/>
+        <path d="M 310 334 q 10 4 20 0"/>
+      </g>
+    </g>
+
+    <!-- ── ЛЕВАЯ РУКА (в бок, кисть на поясе) ──────────────── -->
+    <g id="arm-left" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 204 356 C 170 382 132 414 122 446 C 114 474 142 500 186 512" stroke="#060B16" stroke-width="64"/>
+      <path d="M 204 356 C 170 382 132 414 122 446 C 114 474 142 500 186 512" stroke="url(#sleeveGradL)" stroke-width="46"/>
+      <path d="M 190 372 C 160 394 136 424 132 446 C 130 460 140 474 156 486" stroke="#7FB0E6" stroke-width="5.5" stroke-linecap="round" opacity="0.55"/>
+      <path d="M 136 466 q 10 14 26 22" stroke="#0A1730" stroke-width="4" opacity="0.5"/>
+    </g>
+    <g transform="translate(190 509) rotate(17)">
+      <rect x="-32" y="-13" width="64" height="26" rx="11" fill="url(#cyanGrad)" stroke="#060B16" stroke-width="8"/>
+      <path d="M -20 -4 q 18 -6 40 -2" fill="none" stroke="#E4FEFF" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+    </g>
+    <g id="hand-left" transform="translate(212 520) rotate(22)">
+      <rect x="-28" y="-24" width="56" height="48" rx="21" fill="#1E355B" stroke="#060B16" stroke-width="9"/>
+      <ellipse cx="-24" cy="2" rx="12" ry="9" fill="#28497C" stroke="#060B16" stroke-width="8" transform="rotate(-18 -24 2)"/>
+      <g fill="none" stroke="#060B16" stroke-width="5" stroke-linecap="round">
+        <path d="M -4 12 q 8 5 16 0"/>
+        <path d="M 8 12 q 8 5 16 0"/>
+      </g>
+      <path d="M -12 -12 q 8 -5 18 -2" fill="none" stroke="#6C9AD0" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+    </g>
+
+    <!-- ── ПРАВАЯ РУКА (вверх, «рок-он») ───────────────────── -->
+    <g id="arm-right" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 438 356 C 488 366 530 400 536 436 C 538 456 520 446 512 418 C 505 392 502 370 502 354" stroke="#060B16" stroke-width="62"/>
+      <path d="M 438 356 C 488 366 530 400 536 436 C 538 456 520 446 512 418 C 505 392 502 370 502 354" stroke="url(#sleeveGradR)" stroke-width="44"/>
+      <path d="M 456 370 C 490 382 516 402 524 424" stroke="#7FB0E6" stroke-width="5.5" stroke-linecap="round" opacity="0.55"/>
+      <path d="M 506 408 q 8 10 6 22" stroke="#0A1730" stroke-width="4" opacity="0.5"/>
+    </g>
+    <g transform="translate(502 352) rotate(-7)">
+      <rect x="-30" y="-10" width="60" height="22" rx="10" fill="url(#cyanGrad)" stroke="#060B16" stroke-width="8"/>
+      <path d="M -18 -1 q 18 -5 36 -2" fill="none" stroke="#E4FEFF" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+    </g>
+    <g id="hand-right" transform="translate(505 316) rotate(-8)">
+      <!-- указательный палец -->
+      <rect x="-27" y="-76" width="23" height="70" rx="11.5" fill="#254373" stroke="#060B16" stroke-width="9"/>
+      <!-- мизинец -->
+      <rect x="10" y="-66" width="21" height="60" rx="10.5" fill="#254373" stroke="#060B16" stroke-width="9" transform="rotate(22 20 -6)"/>
+      <!-- большой палец -->
+      <rect x="-52" y="-12" width="34" height="23" rx="11.5" fill="#2A4B7E" stroke="#060B16" stroke-width="9" transform="rotate(-30 -35 -2)"/>
+      <!-- кулак -->
+      <rect x="-30" y="-18" width="60" height="50" rx="22" fill="#1E355B" stroke="#060B16" stroke-width="9"/>
+      <!-- поджатые средний и безымянный -->
+      <rect x="-8" y="-15" width="16" height="32" rx="8" fill="#2A4B7E" stroke="#060B16" stroke-width="8"/>
+      <rect x="9" y="-13" width="16" height="30" rx="8" fill="#2A4B7E" stroke="#060B16" stroke-width="8" transform="rotate(5 17 2)"/>
+      <path d="M -18 10 q 14 8 30 4" fill="none" stroke="#7FB0E6" stroke-width="4.5" stroke-linecap="round" opacity="0.6"/>
+      <path d="M -15 -66 q 6 -6 11 0" fill="none" stroke="#7FB0E6" stroke-width="3.6" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- ── ГОЛОВА ──────────────────────────────────────────── -->
+    <g id="head">
+      <path d="M 320 126 C 368 126 414 146 424 190 C 430 214 428 238 414 258 C 398 280 362 294 320 294 C 278 294 242 280 226 258 C 212 238 210 214 216 190 C 226 146 272 126 320 126 Z" fill="url(#headGrad)" stroke="#060B16" stroke-width="11" stroke-linejoin="round"/>
+      <!-- блик сверху -->
+      <path d="M 246 166 C 264 144 294 135 328 135" fill="none" stroke="#7FB0E6" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+      <path d="M 232 240 C 238 262 256 276 278 284" fill="none" stroke="#0A1730" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+      <!-- усиковые розетки -->
+      <circle cx="282" cy="140" r="11" fill="#FF9F1C" stroke="#060B16" stroke-width="7"/>
+      <circle cx="358" cy="140" r="11" fill="#FF9F1C" stroke="#060B16" stroke-width="7"/>
+      <circle cx="279" cy="137" r="3.2" fill="#FFE0A6"/>
+      <circle cx="355" cy="137" r="3.2" fill="#FFE0A6"/>
+
+      <!-- глаза -->
+      <g id="eyes">
+        <path d="M 230 210 C 232 186 250 172 272 172 C 294 172 308 186 309 207 C 309 227 290 241 267 241 C 244 241 230 229 230 210 Z" fill="url(#eyeGrad)" stroke="#060B16" stroke-width="9"/>
+        <path d="M 410 210 C 408 186 390 172 368 172 C 346 172 332 186 331 207 C 331 227 350 241 373 241 C 396 241 410 229 410 210 Z" fill="url(#eyeGrad)" stroke="#060B16" stroke-width="9"/>
+        <!-- радужка/зрачки -->
+        <circle cx="278" cy="209" r="17" fill="#2FDCF2" stroke="#060B16" stroke-width="6"/>
+        <circle cx="278" cy="210" r="9.5" fill="#071021"/>
+        <circle cx="272" cy="203" r="4.5" fill="#FFFDF4"/>
+        <circle cx="284" cy="216" r="2.6" fill="#A8F8FF"/>
+        <circle cx="382" cy="209" r="17" fill="#2FDCF2" stroke="#060B16" stroke-width="6"/>
+        <circle cx="382" cy="210" r="9.5" fill="#071021"/>
+        <circle cx="376" cy="203" r="4.5" fill="#FFFDF4"/>
+        <circle cx="388" cy="216" r="2.6" fill="#A8F8FF"/>
+        <!-- румянец -->
+        <ellipse cx="246" cy="248" rx="12" ry="6.5" fill="#FF7A5C" opacity="0.38"/>
+        <ellipse cx="394" cy="248" rx="12" ry="6.5" fill="#FF7A5C" opacity="0.38"/>
+      </g>
+
+      <!-- брови -->
+      <g id="brows" fill="none" stroke-linecap="round">
+        <path d="M 232 153 Q 264 150 300 168" stroke="#060B16" stroke-width="21"/>
+        <path d="M 232 153 Q 264 150 300 168" stroke="#FF9F1C" stroke-width="11"/>
+        <path d="M 340 152 Q 374 133 406 156" stroke="#060B16" stroke-width="21"/>
+        <path d="M 340 152 Q 374 133 406 156" stroke="#FF9F1C" stroke-width="11"/>
+      </g>
+
+      <!-- ухмылка + клычок -->
+      <g id="mouth">
+        <path d="M 286 254 Q 320 280 364 254 Q 373 250 378 243" fill="none" stroke="#060B16" stroke-width="9" stroke-linecap="round"/>
+        <path d="M 345 263 L 353 282 L 361 266 Z" fill="#FFF6E3" stroke="#060B16" stroke-width="5.5" stroke-linejoin="round"/>
+        <path d="M 287 254 q -5 2 -7 7" fill="none" stroke="#060B16" stroke-width="7" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- ── ЧАШКИ НАУШНИКОВ (поверх головы) ─────────────────── -->
+    <g id="cups">
+      <g transform="translate(194 232) rotate(-6)">
+        <rect x="-35" y="-49" width="70" height="98" rx="30" fill="#223C66" stroke="#060B16" stroke-width="11"/>
+        <rect x="-25" y="-38" width="50" height="77" rx="22" fill="#172B4B"/>
+        <circle cx="0" cy="0" r="27" fill="url(#cupGlow)" stroke="#060B16" stroke-width="9"/>
+        <circle cx="0" cy="0" r="16" fill="#0B2138" stroke="#9BF6FF" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="6" fill="#2FDCF2"/>
+        <path d="M -19 -10 A 22 22 0 0 1 -2 -22" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+        <path d="M -23 -30 q 10 -11 26 -12" fill="none" stroke="#7FB0E6" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="0" cy="-38" r="5" fill="#FF9F1C" stroke="#060B16" stroke-width="4"/>
+        <!-- серьга-кольцо -->
+        <path d="M -28 48 L -28 53" fill="none" stroke="#060B16" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="-28" cy="62" r="9" fill="none" stroke="#060B16" stroke-width="11"/>
+        <circle cx="-28" cy="62" r="9" fill="none" stroke="#FFC24B" stroke-width="5"/>
+      </g>
+      <g transform="translate(446 232) rotate(6)">
+        <rect x="-35" y="-49" width="70" height="98" rx="30" fill="#223C66" stroke="#060B16" stroke-width="11"/>
+        <rect x="-25" y="-38" width="50" height="77" rx="22" fill="#172B4B"/>
+        <circle cx="0" cy="0" r="27" fill="url(#cupGlow)" stroke="#060B16" stroke-width="9"/>
+        <circle cx="0" cy="0" r="16" fill="#0B2138" stroke="#9BF6FF" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="6" fill="#2FDCF2"/>
+        <path d="M -19 -10 A 22 22 0 0 1 -2 -22" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+        <path d="M -23 -30 q 10 -11 26 -12" fill="none" stroke="#7FB0E6" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="0" cy="-38" r="5" fill="#FF9F1C" stroke="#060B16" stroke-width="4"/>
+      </g>
+    </g>
+
+    <!-- ── ИСКРЫ ───────────────────────────────────────────── -->
+    <g id="sparkles" stroke-linejoin="round">
+      <path d="M 574 286 Q 574 306 594 306 Q 574 306 574 326 Q 574 306 554 306 Q 574 306 574 286 Z" fill="#8FF4FF" stroke="#060B16" stroke-width="5"/>
+      <path d="M 548 250 Q 548 262 560 262 Q 548 262 548 274 Q 548 262 536 262 Q 548 262 548 250 Z" fill="#FFC24B" stroke="#060B16" stroke-width="4.5"/>
+      <path d="M 94 118 Q 94 130 106 130 Q 94 130 94 142 Q 94 130 82 130 Q 94 130 94 118 Z" fill="#FFC24B" stroke="#060B16" stroke-width="4.5"/>
+      <circle cx="596" cy="270" r="4" fill="#FFF1D6"/>
+      <circle cx="72" cy="106" r="3.4" fill="#8FF4FF"/>
+    </g>
+  </g>
+</svg>

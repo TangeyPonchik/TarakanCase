@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B0D15" />
+    <meta
+      name="description"
+      content="TarakanCase — яркий фанатский симулятор открытия кейсов CS:GO. Официальные рендеры скинов, честные шансы, коллекция и никаких реальных ставок."
+    />
+    <title>TarakanCase — кейсы, которые шевелятся</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/Unbounded-cyrillic-500_900.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/Onest-cyrillic-400_800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="opening.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <!-- SVG-спрайт интерфейсных иконок -->
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" /></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.7 6.3.9-4.6 4.4 1.1 6.2L12 17.3l-5.5 2.9 1.1-6.2L3 9.6l6.3-.9L12 3Z" /></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.7a5.2 5.2 0 0 0-7.4 0L12 7.1l-1.4-1.4a5.2 5.2 0 0 0-7.4 7.4L12 21l8.8-7.9a5.2 5.2 0 0 0 0-7.4Z" /></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8ZM9 8V6a3 3 0 0 1 6 0v2" /></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" /></symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5ZM3 7l9 5 9-5M12 12v10" /></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.6 5.6 4.4 9.4 10 10-5.6.6-9.4 4.4-10 10-.6-5.6-4.4-9.4-10-10 5.6-.6 9.4-4.4 10-10ZM19 2v4M17 4h4M5 17v4M3 19h4" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+      <symbol id="i-sound-on" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4ZM16 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" /></symbol>
+      <symbol id="i-sound-off" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4ZM17 9l5 6M22 9l-5 6" /></symbol>
+      <symbol id="i-sell" viewBox="0 0 24 24"><path d="M4 7h15l-3-3M20 17H5l3 3M19 7l-3 3M5 17l3-3" /></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 7.7 8 9 4.6-1.3 8-4 8-9V6l-8-3ZM8.5 12l2.4 2.4 4.6-4.8" /></symbol>
+      <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" /><circle cx="9" cy="9" r="1" fill="currentColor" stroke="none" /><circle cx="15" cy="15" r="1" fill="currentColor" stroke="none" /><circle cx="15" cy="9" r="1" fill="currentColor" stroke="none" /><circle cx="9" cy="15" r="1" fill="currentColor" stroke="none" /></symbol>
+      <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3ZM9 8h6M9 12h6M9 16h3" /></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5" /><circle cx="6" cy="12" r="2.5" /><circle cx="18" cy="19" r="2.5" /><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6" /></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5" /></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z" /></symbol>
+      <symbol id="i-skip" viewBox="0 0 24 24"><path d="m5 5 9 7-9 7V5ZM19 5v14" /></symbol>
+    </svg>
+
+    <div class="page-shell">
+      <header class="site-header" id="siteHeader">
+        <div class="header-inner container">
+          <a class="brand" href="#cases" aria-label="TarakanCase — на главную">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <rect width="48" height="48" rx="15" fill="#FF7A1A" />
+                <path d="M15 17c-4-4-7-5-9-4M33 17c4-4 7-5 9-4" fill="none" stroke="#0B0D15" stroke-width="2.6" stroke-linecap="round" />
+                <circle cx="8" cy="14" r="2.2" fill="#19DDF0" />
+                <circle cx="40" cy="14" r="2.2" fill="#19DDF0" />
+                <path d="M13 31c0-6 4-10 11-10s11 4 11 10-4 8-11 8-11-2-11-8Z" fill="#0B0D15" />
+                <path d="M24 22c5 0 8 3.8 8 9s-3 7-8 7-8-1.8-8-7 3-9 8-9Z" fill="#FFF4E4" />
+                <path d="M24 23v14M18 29h12" fill="none" stroke="#0B0D15" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="18.5" cy="25" r="1.3" fill="#0B0D15" />
+                <circle cx="29.5" cy="25" r="1.3" fill="#0B0D15" />
+                <path d="m12 34-4 3M17 39l-2 5M31 39l2 5M36 34l4 3" fill="none" stroke="#0B0D15" stroke-width="2.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="brand-word">Tarakan<span>Case</span></span>
+          </a>
+
+          <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
+            <a class="nav-link is-active" href="#cases" data-route="cases">Кейсы</a>
+            <a class="nav-link" href="#collection" data-route="collection">
+              Коллекция
+              <span class="nav-badge" id="collectionBadge" hidden>0</span>
+            </a>
+            <a class="nav-link" href="#history" data-route="history">Хроника</a>
+            <a class="nav-link" href="#about" data-route="about">Механика</a>
+          </nav>
+
+          <div class="header-actions">
+            <button class="sound-toggle" id="soundToggle" type="button" aria-label="Выключить звук" aria-pressed="true" title="Звук">
+              <svg class="icon icon-sound-on"><use href="#i-sound-on" /></svg>
+              <svg class="icon icon-sound-off"><use href="#i-sound-off" /></svg>
+              <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            </button>
+            <button class="wallet-btn" id="walletBtn" type="button" data-wallet aria-label="Открыть кошелёк">
+              <span class="coin" aria-hidden="true">Ж</span>
+              <span class="wallet-copy">
+                <span class="wallet-label">Кошелёк</span>
+                <strong data-balance>3 000 Ж</strong>
+              </span>
+              <span class="wallet-plus" aria-hidden="true"><svg class="icon"><use href="#i-plus" /></svg></span>
+            </button>
+            <button class="menu-btn" id="mobileMenuBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+              <span></span><span></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mobile-nav" id="mobileNav" hidden>
+          <div class="mobile-nav-inner container">
+            <a class="mobile-link is-active" href="#cases" data-route="cases"><span>01</span>Кейсы</a>
+            <a class="mobile-link" href="#collection" data-route="collection"><span>02</span>Коллекция <em id="mobileCollectionBadge">0</em></a>
+            <a class="mobile-link" href="#history" data-route="history"><span>03</span>Хроника</a>
+            <a class="mobile-link" href="#about" data-route="about"><span>04</span>Механика</a>
+            <div class="mobile-nav-foot">
+              <span>Жуки — игровая валюта. Без реальных денег.</span>
+              <button class="btn btn-cream btn-sm" type="button" data-wallet>Открыть кошелёк <svg class="icon"><use href="#i-arrow" /></svg></button>
+            </div>
+            <div class="mobile-sound-row">
+              <span>Звук и тактильные щелчки ленты</span>
+              <button type="button" data-sound-toggle aria-pressed="true">
+                <svg class="icon icon-sound-on"><use href="#i-sound-on" /></svg>
+                <svg class="icon icon-sound-off"><use href="#i-sound-off" /></svg>
+                <span data-sound-label>Включён</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span>Честные шансы</span><i>✦</i><span>Только кейсы — никаких ставок</span><i>✦</i><span>Официальные рендеры CS:GO</span><i>✦</i><span>Шевели усами</span><i>✦</i>
+            <span>Честные шансы</span><i>✦</i><span>Только кейсы — никаких ставок</span><i>✦</i><span>Официальные рендеры CS:GO</span><i>✦</i><span>Шевели усами</span><i>✦</i>
+          </div>
+          <div class="ticker-group">
+            <span>Честные шансы</span><i>✦</i><span>Только кейсы — никаких ставок</span><i>✦</i><span>Официальные рендеры CS:GO</span><i>✦</i><span>Шевели усами</span><i>✦</i>
+            <span>Честные шансы</span><i>✦</i><span>Только кейсы — никаких ставок</span><i>✦</i><span>Официальные рендеры CS:GO</span><i>✦</i><span>Шевели усами</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+
+      <main id="main">
+        <!-- ================= КЕЙСЫ / ГЛАВНАЯ ================= -->
+        <section class="view view-cases is-active" id="view-cases" data-view="cases">
+          <div class="hero container">
+            <div class="hero-copy">
+              <span class="eyebrow eyebrow-hero"><i class="live-dot"></i>Фанатский симулятор кейсов CS:GO</span>
+              <h1 class="hero-title">
+                Кейсы,<br />которые<br />
+                <span class="hero-accent">шевелятся<svg class="hero-underline" viewBox="0 0 420 24" preserveAspectRatio="none" aria-hidden="true"><path d="M5 15C78 3 154 22 225 11c66-10 121 11 190-2" /></svg></span>
+              </h1>
+              <p class="hero-lead">
+                Затягивай в <strong>TarakanCase</strong>, где удача ползает рядом. Вскрывай культовые кейсы, лови редкие скины на «Тараканьей тропе» и собирай коллекцию, которой позавидует даже Рокки.
+              </p>
+              <div class="hero-actions">
+                <button class="btn btn-primary btn-lg" type="button" data-scroll-to="catalog">
+                  Выбрать кейс
+                  <svg class="icon"><use href="#i-arrow-down" /></svg>
+                </button>
+                <a class="btn btn-ghost btn-lg" href="#about">
+                  <span class="play-dot"><svg class="icon"><use href="#i-play" /></svg></span>
+                  Как это работает
+                </a>
+              </div>
+              <div class="hero-proof">
+                <div class="proof-item"><strong>6</strong><span>культовых кейсов</span></div>
+                <div class="proof-item"><strong>84</strong><span>реальных скина</span></div>
+                <div class="proof-item"><strong>0,26%</strong><span>шанс на ★</span></div>
+                <div class="proof-item proof-item--text"><strong>0 ₽</strong><span>реальных ставок</span></div>
+              </div>
+            </div>
+
+            <div class="hero-art" id="heroArt" aria-label="Рокки и его любимый Gamma Case">
+              <div class="hero-sun" aria-hidden="true"></div>
+              <div class="hero-disc" aria-hidden="true"></div>
+              <div class="hero-dots" aria-hidden="true"></div>
+              <svg class="hero-ringtext" viewBox="0 0 620 620" aria-hidden="true">
+                <defs>
+                  <path id="heroRingPath" d="M310 310 m-278 0 a278 278 0 1 1 556 0 a278 278 0 1 1 -556 0" />
+                </defs>
+                <text>
+                  <textPath href="#heroRingPath" startOffset="0">ШЕВЕЛИ УСАМИ ✦ TARAKANCASE ✦ ШЕВЕЛИ УСАМИ ✦ TARAKANCASE ✦</textPath>
+                </text>
+              </svg>
+              <div class="hero-floor" aria-hidden="true"></div>
+              <img class="hero-mascot" src="assets/mascot-hero.svg" alt="Рокки — дерзкий таракан-рокер в оранжевом панцире" width="640" height="640" />
+              <div class="hero-case-wrap">
+                <span class="hero-case-shadow" aria-hidden="true"></span>
+                <img class="hero-case" src="assets/cases/crate-4236.webp" alt="Gamma Case" width="600" height="450" />
+                <span class="hero-case-glint" aria-hidden="true"></span>
+              </div>
+              <div class="hero-sticker hero-sticker--top">
+                <span class="sticker-label">шанс на ★</span>
+                <strong>0,26%</strong>
+                <span class="sticker-star" aria-hidden="true">★</span>
+              </div>
+              <div class="hero-sticker hero-sticker--featured" id="heroFeatured">
+                <span class="featured-art"><img src="assets/items/skin-405f5570d1f6.webp" alt="" width="1024" height="768" /></span>
+                <span class="featured-copy">
+                  <small>сейчас в тренде</small>
+                  <strong>AK-47 | Nightwish</strong>
+                  <em>из Dreams &amp; Nightmares</em>
+                </span>
+              </div>
+              <div class="hero-tag hero-tag--cyan">без ставок</div>
+              <div class="hero-tag hero-tag--orange">только кейсы</div>
+            </div>
+          </div>
+
+          <section class="catalog-section container" id="catalog" aria-labelledby="catalogTitle">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">Каталог <i>/</i> 01</span>
+                <h2 id="catalogTitle">Выбери свой <span class="text-orange">тайник</span></h2>
+              </div>
+              <p>Шесть легендарных кейсов, шесть характеров. В каждом — 14 реальных предметов, включая один редчайший ★. Цена вскрытия видна сразу.</p>
+            </div>
+            <div class="cases-grid" id="casesGrid"></div>
+            <div class="catalog-foot">
+              <div class="catalog-note">
+                <svg class="icon"><use href="#i-shield" /></svg>
+                <span>Все шансы открыты. Анимация не влияет на результат — предмет выбирается до старта вращения.</span>
+              </div>
+              <a class="text-link" href="#about">Смотреть механику <svg class="icon"><use href="#i-arrow" /></svg></a>
+            </div>
+          </section>
+
+          <section class="recent-section container" id="homeRecent" aria-labelledby="homeRecentTitle" hidden>
+            <div class="section-heading section-heading--compact">
+              <div>
+                <span class="eyebrow">Твои трофеи <i>/</i> свежее</span>
+                <h2 id="homeRecentTitle">Последние из <span class="text-cyan">тайника</span></h2>
+              </div>
+              <a class="text-link" href="#collection">Вся коллекция <svg class="icon"><use href="#i-arrow" /></svg></a>
+            </div>
+            <div class="recent-strip" id="recentStrip"></div>
+          </section>
+
+          <section class="steps-band" aria-labelledby="stepsTitle">
+            <div class="container">
+              <div class="steps-head">
+                <span class="eyebrow eyebrow-dark">Как это устроено <i>/</i> 3 шага</span>
+                <h2 id="stepsTitle">От крышки кейса<br />до твоего <span>трофея</span></h2>
+                <p>Никаких рулеток, апгрейдеров и ставок. Только кейс, честный рандом и красивая лента.</p>
+              </div>
+              <ol class="steps-list">
+                <li class="step-card">
+                  <span class="step-num">01</span>
+                  <span class="step-icon"><svg class="icon"><use href="#i-cube" /></svg></span>
+                  <h3>Выбираешь кейс</h3>
+                  <p>Шесть культовых серий CS:GO. Цена фиксированная, без скрытых комиссий и «доплаты за удачу».</p>
+                </li>
+                <li class="step-card">
+                  <span class="step-num">02</span>
+                  <span class="step-icon"><svg class="icon"><use href="#i-spark" /></svg></span>
+                  <h3>Запускаешь тропу</h3>
+                  <p>Кейс вскрывается, а лента с реальными скинами несётся мимо метки и плавно тормозит на твоём дропе.</p>
+                </li>
+                <li class="step-card">
+                  <span class="step-num">03</span>
+                  <span class="step-icon"><svg class="icon"><use href="#i-bag" /></svg></span>
+                  <h3>Забираешь в коллекцию</h3>
+                  <p>Скин получает паспорт и остаётся на витрине. Храни, продавай за жуков или открывай следующий.</p>
+                </li>
+              </ol>
+            </div>
+          </section>
+
+          <section class="home-cta container">
+            <div class="cta-panel">
+              <div class="cta-copy">
+                <span class="eyebrow">Ночная смена открыта</span>
+                <h2>Твой дроп уже<br /><span class="text-cyan">точит усы.</span></h2>
+                <p>Начни с 3 000 жуков на старте. Этого хватит на первый заход — а дальше как повезёт.</p>
+                <button class="btn btn-primary btn-lg" type="button" data-scroll-to="catalog">К кейсам <svg class="icon"><use href="#i-arrow" /></svg></button>
+              </div>
+              <div class="cta-visual" aria-hidden="true">
+                <span class="cta-sun"></span>
+                <img src="assets/mascot-mini.svg" alt="" width="300" height="300" onerror="this.style.display='none'" />
+                <span class="cta-bubble">погнали!</span>
+                <span class="cta-bubble cta-bubble--two">у меня хорошее предчувствие</span>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <!-- ================= КОЛЛЕКЦИЯ ================= -->
+        <section class="view view-collection" id="view-collection" data-view="collection" hidden>
+          <div class="page-hero container">
+            <div class="page-hero-copy">
+              <span class="eyebrow">Твоя витрина <i>/</i> 02</span>
+              <h1>Коллекция<span class="text-orange">.</span></h1>
+              <p>Каждый дроп получает паспорт и остаётся здесь. Сортируй, отмечай любимые и продавай за жуков, когда захочешь освободить место.</p>
+            </div>
+            <div class="collection-stats" aria-label="Сводка коллекции">
+              <div class="stat-tile stat-tile--cream">
+                <span>Оценка коллекции</span>
+                <strong id="collectionTotal">0 Ж</strong>
+                <small>суммарная стоимость предметов</small>
+              </div>
+              <div class="stat-tile">
+                <span>Предметов</span>
+                <strong id="collectionCount">0</strong>
+                <small>лучший дроп — <b id="collectionBest">пока нет</b></small>
+              </div>
+            </div>
+          </div>
+
+          <div class="collection-body container">
+            <div class="collection-toolbar">
+              <div class="chips" id="collectionFilters" role="group" aria-label="Фильтр по редкости"></div>
+              <label class="sort-control" for="collectionSort">
+                <span>Сортировка</span>
+                <select id="collectionSort">
+                  <option value="new">Сначала новые</option>
+                  <option value="price-desc">Сначала дорогие</option>
+                  <option value="price-asc">Сначала дешёвые</option>
+                  <option value="rarity">По редкости</option>
+                </select>
+                <svg class="icon"><use href="#i-chevron" /></svg>
+              </label>
+            </div>
+            <div class="collection-grid" id="collectionGrid"></div>
+            <div class="empty-state empty-state--collection" id="collectionEmpty" hidden>
+              <div class="empty-art">
+                <span class="empty-blob"></span>
+                <img src="assets/mascot-mini.svg" alt="Рокки заглядывает в пустую витрину" width="300" height="300" />
+              </div>
+              <span class="eyebrow">Витрина пока пустует</span>
+              <h2 id="collectionEmptyTitle">Рокки уже занял<br />лучшее место.</h2>
+              <p id="collectionEmptyText">Открой первый кейс — и здесь появится твой первый трофей с официальным рендером и паспортом.</p>
+              <button class="btn btn-primary btn-lg" id="collectionEmptyAction" type="button" data-goto="cases">Выбрать кейс <svg class="icon"><use href="#i-arrow" /></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= ХРОНИКА ================= -->
+        <section class="view view-history" id="view-history" data-view="history" hidden>
+          <div class="page-hero container">
+            <div class="page-hero-copy">
+              <span class="eyebrow">Журнал ночной смены <i>/</i> 03</span>
+              <h1>Хроника<span class="text-cyan">.</span></h1>
+              <p>Все вскрытия, продажи и переводы от Рокки — в одном месте. Здесь видно, как растёт твоя коллекция и сколько жуков уже прошло через руки.</p>
+            </div>
+            <div class="history-summary-grid" id="historyStats"></div>
+          </div>
+
+          <div class="history-body container">
+            <div class="history-layout" id="historyLayout">
+              <div class="history-main">
+                <div class="history-toolbar">
+                  <h2>События</h2>
+                  <div class="chips" id="historyFilters" role="group" aria-label="Фильтр событий"></div>
+                </div>
+                <div class="history-list" id="historyList"></div>
+              </div>
+              <aside class="history-side" id="historySide" aria-label="Редкие находки"></aside>
+            </div>
+            <div class="empty-state empty-state--history" id="historyEmpty" hidden>
+              <span class="empty-line" aria-hidden="true">✦ ✦ ✦</span>
+              <h2>Пока тихо,<br />как в тёмном углу.</h2>
+              <p>Открой первый кейс — хроника сама запишет дроп, стоимость и номер твоего трофея.</p>
+              <button class="btn btn-primary btn-lg" type="button" data-goto="cases">Начать охоту <svg class="icon"><use href="#i-arrow" /></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= МЕХАНИКА ================= -->
+        <section class="view view-about" id="view-about" data-view="about" hidden>
+          <div class="page-hero container">
+            <div class="page-hero-copy">
+              <span class="eyebrow">Без магии и подкруток <i>/</i> 04</span>
+              <h1>Механика<span class="text-orange">.</span></h1>
+              <p>TarakanCase — симулятор. Здесь не нужны реальные деньги, а результат зависит только от генератора случайных чисел, а не от скорости интернета или «нужного» момента для клика.</p>
+            </div>
+            <div class="about-stamp" aria-hidden="true">
+              <span class="about-stamp-top">проверено</span>
+              <strong>Рокки</strong>
+              <span class="about-stamp-bottom">лапой и усами</span>
+              <svg viewBox="0 0 190 190">
+                <defs><path id="stampCircle" d="M95 95 m-72 0 a72 72 0 1 1 144 0 a72 72 0 1 1 -144 0" /></defs>
+                <text><textPath href="#stampCircle" startOffset="2%">ЧЕСТНЫЙ РАНДОМ • TARAKANCASE • ЧЕСТНЫЙ РАНДОМ •</textPath></text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="about-body container">
+            <section class="odds-panel" aria-labelledby="oddsTitle">
+              <div class="odds-copy">
+                <span class="eyebrow">Шансы как в CS:GO</span>
+                <h2 id="oddsTitle">Что лежит<br />в каждом кейсе</h2>
+                <p>Категории и их вероятности взяты из классической системы дропа CS:GO. Внутри категории все предметы выпадают с равным шансом. В нашей курируемой выборке — 5 Mil-Spec, 4 Restricted, 2 Classified, 2 Covert и 1 редкий ★.</p>
+                <div class="odds-note">
+                  <svg class="icon"><use href="#i-shield" /></svg>
+                  <span>Сумма вероятностей — ровно 100%. Шанс указан на один запуск ленты.</span>
+                </div>
+              </div>
+              <div class="odds-table-wrap">
+                <div class="odds-head">
+                  <span>Редкость</span><span>Шанс категории</span><span>Предметов в кейсе</span>
+                </div>
+                <div class="odds-list" id="oddsList"></div>
+                <p class="odds-footnote">Пример: шанс выбить конкретный Mil-Spec-скин — 79,92% ÷ 5 = 15,984%. Шанс на единственный ★-предмет — 0,26%.</p>
+              </div>
+            </section>
+
+            <section class="fair-section" aria-labelledby="fairTitle">
+              <div class="section-heading">
+                <div>
+                  <span class="eyebrow">Анатомия дропа <i>/</i> без секретов</span>
+                  <h2 id="fairTitle">Как рождается <span class="text-cyan">результат</span></h2>
+                </div>
+                <p>Предмет выбирается в момент нажатия на кнопку. Лента и конфетти — только представление, которое показывает уже готовый ответ.</p>
+              </div>
+              <div class="fair-grid">
+                <article class="fair-card">
+                  <span class="fair-index">01</span>
+                  <span class="fair-icon"><svg class="icon"><use href="#i-dice" /></svg></span>
+                  <h3>Криптографический бросок</h3>
+                  <p>Браузерный <code>crypto.getRandomValues()</code> выдаёт случайное число. Мы сравниваем его с весами редкостей, без «подкрутки» под баланс игрока.</p>
+                  <span class="fair-chip">0 … 999 999</span>
+                </article>
+                <article class="fair-card">
+                  <span class="fair-index">02</span>
+                  <span class="fair-icon"><svg class="icon"><use href="#i-cube" /></svg></span>
+                  <h3>Редкость, затем предмет</h3>
+                  <p>Сначала определяется категория по классическим весам CS:GO, затем равновероятно выбирается один из предметов этой категории в выбранном кейсе.</p>
+                  <span class="fair-chip">вес → категория → скин</span>
+                </article>
+                <article class="fair-card">
+                  <span class="fair-index">03</span>
+                  <span class="fair-icon"><svg class="icon"><use href="#i-receipt" /></svg></span>
+                  <h3>Чек и «Тараканья тропа»</h3>
+                  <p>Дроп сразу записывается в коллекцию и хронику. Даже если закрыть страницу во время вращения, предмет никуда не денется — он уже твой.</p>
+                  <span class="fair-chip">результат зафиксирован</span>
+                </article>
+              </div>
+            </section>
+
+            <section class="rules-panel" aria-labelledby="rulesTitle">
+              <div class="rules-copy">
+                <span class="eyebrow eyebrow-dark">Правила песочницы</span>
+                <h2 id="rulesTitle">Это игра.<br />И мы говорим об этом прямо.</h2>
+              </div>
+              <ul class="rules-list">
+                <li><span>01</span><div><strong>Жуки — не деньги</strong><p>Внутренняя валюта симулятора. Её нельзя купить, продать или вывести. Пополнение кошелька — бесплатный демо-бонус.</p></div></li>
+                <li><span>02</span><div><strong>Скины остаются здесь</strong><p>Предметы и жуки живут только в этом браузере. Никаких обменов со Steam, торговых ссылок и реальных выплат.</p></div></li>
+                <li><span>03</span><div><strong>Цены условные</strong><p>Оценка в жуках нужна для баланса игры и не отражает реальную стоимость предметов на торговых площадках.</p></div></li>
+                <li><span>04</span><div><strong>Никаких других казино-механик</strong><p>Только открытие кейсов, коллекция и продажа внутри симулятора. Ни рулеток, ни апгрейдеров, ни ставок на исход.</p></div></li>
+              </ul>
+            </section>
+
+            <section class="faq-section" aria-labelledby="faqTitle">
+              <div class="section-heading">
+                <div>
+                  <span class="eyebrow">Частые вопросы <i>/</i> FAQ</span>
+                  <h2 id="faqTitle">Спросить у <span class="text-orange">Рокки</span></h2>
+                </div>
+                <p>Коротко о том, что обычно интересует новичков.</p>
+              </div>
+              <div class="faq-list">
+                <div class="faq-item">
+                  <button class="faq-q" type="button" data-accordion aria-expanded="false" aria-controls="faq-a1" id="faq-q1"><span>Это настоящие кейсы CS:GO?</span><span class="faq-plus" aria-hidden="true"></span></button>
+                  <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-inner"><p>Названия, редкости и изображения — настоящие: они взяты из открытого набора ByMykel/CSGO-API, собранного из файлов игры, а рендеры — с официального Steam CDN. При этом сам TarakanCase — фанатский симулятор: он не связан с Valve, не использует игровые аккаунты и не выдаёт предметы в Steam.</p></div></div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-q" type="button" data-accordion aria-expanded="false" aria-controls="faq-a2" id="faq-q2"><span>Можно ли продать скины за реальные деньги?</span><span class="faq-plus" aria-hidden="true"></span></button>
+                  <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a-inner"><p>Нет. Продажа внутри сайта — это обмен предмета на жуков, игровую валюту симулятора. Реальных платежей, выплат и вывода здесь нет и быть не может.</p></div></div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-q" type="button" data-accordion aria-expanded="false" aria-controls="faq-a3" id="faq-q3"><span>Почему у кейсов по 14 предметов, а не 17?</span><span class="faq-plus" aria-hidden="true"></span></button>
+                  <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a-inner"><p>Мы взяли курируемую выборку из реального состава каждого кейса: 5 Mil-Spec, 4 Restricted, 2 Classified, 2 Covert и 1 редкий ★-предмет. Вероятности категорий при этом сохранены, но шанс конкретного скина отличается от полного игрового пула. Это симулятор для удовольствия, а не торговый калькулятор.</p></div></div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-q" type="button" data-accordion aria-expanded="false" aria-controls="faq-a4" id="faq-q4"><span>Куда пропадёт мой прогресс?</span><span class="faq-plus" aria-hidden="true"></span></button>
+                  <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-inner"><p>Баланс, коллекция, избранное и хроника хранятся в localStorage этого браузера. Они останутся после перезагрузки, но не перенесутся на другое устройство. Сбросить профиль и начать заново можно в кошельке.</p></div></div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-q" type="button" data-accordion aria-expanded="false" aria-controls="faq-a5" id="faq-q5"><span>Откуда берутся картинки и кто такой Рокки?</span><span class="faq-plus" aria-hidden="true"></span></button>
+                  <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-inner"><p>Официальные рендеры скинов и кейсов Valve загружены с Steam CDN в размерах 1024×768 и 600×450 и лежат локально, чтобы сайт работал быстро и офлайн. Рокки — наш оригинальный таракан-рокер и маскот: он не из игры и нарисован специально для TarakanCase.</p></div></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="about-cta">
+              <div>
+                <span class="eyebrow">Хватит теории</span>
+                <h2>Проверь удачу<br /><span class="text-orange">на вкус.</span></h2>
+              </div>
+              <button class="btn btn-primary btn-xl" type="button" data-goto="cases">К кейсам <svg class="icon"><use href="#i-arrow" /></svg></button>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-top container">
+          <div class="footer-brand">
+            <a class="brand" href="#cases" aria-label="TarakanCase — на главную">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <rect width="48" height="48" rx="15" fill="#FF7A1A" />
+                  <path d="M15 17c-4-4-7-5-9-4M33 17c4-4 7-5 9-4" fill="none" stroke="#0B0D15" stroke-width="2.6" stroke-linecap="round" />
+                  <circle cx="8" cy="14" r="2.2" fill="#19DDF0" /><circle cx="40" cy="14" r="2.2" fill="#19DDF0" />
+                  <path d="M13 31c0-6 4-10 11-10s11 4 11 10-4 8-11 8-11-2-11-8Z" fill="#0B0D15" />
+                  <path d="M24 22c5 0 8 3.8 8 9s-3 7-8 7-8-1.8-8-7 3-9 8-9Z" fill="#FFF4E4" />
+                  <path d="M24 23v14M18 29h12" fill="none" stroke="#0B0D15" stroke-width="2.2" stroke-linecap="round" />
+                  <circle cx="18.5" cy="25" r="1.3" fill="#0B0D15" /><circle cx="29.5" cy="25" r="1.3" fill="#0B0D15" />
+                  <path d="m12 34-4 3M17 39l-2 5M31 39l2 5M36 34l4 3" fill="none" stroke="#0B0D15" stroke-width="2.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="brand-word">Tarakan<span>Case</span></span>
+            </a>
+            <p>Кейсы, которые шевелятся. Фанатский симулятор без реальных денег, ставок и вывода предметов.</p>
+            <button class="btn btn-cream btn-sm" type="button" data-wallet><span class="coin">Ж</span> Кошелёк</button>
+          </div>
+          <nav class="footer-col" aria-label="Разделы сайта">
+            <h3>Разделы</h3>
+            <a href="#cases">Кейсы</a>
+            <a href="#collection">Коллекция</a>
+            <a href="#history">Хроника</a>
+            <a href="#about">Механика</a>
+          </nav>
+          <div class="footer-col footer-col--wide">
+            <h3>Честно о проекте</h3>
+            <p>Fan-made simulator. Not affiliated with Valve. Item data &amp; official renders via <a href="https://github.com/ByMykel/CSGO-API" target="_blank" rel="noopener noreferrer">ByMykel/CSGO-API</a> (MIT). Counter-Strike and all game content © Valve Corporation.</p>
+            <p class="footer-fine">Игровые названия и изображения принадлежат Valve. Цены в жуках — условность симулятора.</p>
+          </div>
+        </div>
+        <div class="footer-bottom container">
+          <span>© <span id="year">2026</span> TarakanCase. Сделано с уважением к усам.</span>
+          <span>18+ не требуется: здесь только жуки и пиксели.</span>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ================= КОМНАТА ВСКРЫТИЯ ================= -->
+    <div class="opening-room" id="openingRoom" tabindex="-1" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="openingCaseTitle">
+      <div class="opening-atmosphere" aria-hidden="true">
+        <span class="opening-glow opening-glow--one"></span>
+        <span class="opening-glow opening-glow--two"></span>
+        <span class="opening-grid"></span>
+        <span class="opening-bignum" id="openingBigNum">01</span>
+      </div>
+
+      <header class="opening-top">
+        <button class="round-btn" id="openingClose" type="button" aria-label="Закрыть комнату вскрытия">
+          <svg class="icon"><use href="#i-arrow-left" /></svg>
+        </button>
+        <div class="opening-crumb">
+          <span>Комната вскрытия</span>
+          <strong id="openingTitle">Gamma Case</strong>
+        </div>
+        <div class="opening-balance" aria-label="Текущий баланс">
+          <span class="coin" aria-hidden="true">Ж</span>
+          <strong data-balance>3 000 Ж</strong>
+        </div>
+      </header>
+
+      <main class="opening-main">
+        <section class="showcase" aria-label="Выбранный кейс">
+          <div class="showcase-stage">
+            <span class="showcase-halo" aria-hidden="true"></span>
+            <span class="showcase-ring showcase-ring--one" aria-hidden="true"></span>
+            <span class="showcase-ring showcase-ring--two" aria-hidden="true"></span>
+            <span class="showcase-stars" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i></span>
+            <div class="showcase-case-wrap" id="showcaseCaseWrap">
+              <span class="showcase-case-shadow" aria-hidden="true"></span>
+              <img class="showcase-case" id="showcaseCase" src="assets/cases/crate-4236.webp" alt="Gamma Case" width="600" height="450" />
+              <span class="showcase-lid" aria-hidden="true"></span>
+              <span class="showcase-flash" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="showcase-copy">
+            <span class="case-badge" id="openingBadge">Легенда</span>
+            <h1 id="openingCaseTitle">Gamma Case</h1>
+            <p id="openingSubtitle">Неоновая классика: гамма-свечение и ножи-легенды</p>
+            <div class="showcase-meta">
+              <span><b>14</b> предметов</span>
+              <span><b>★</b> <span id="openingRareName">Bayonet | Gamma Doppler</span></span>
+            </div>
+            <div class="showcase-odds" id="openingOddsMini" aria-label="Шансы по редкости"></div>
+          </div>
+        </section>
+
+        <section class="rail-panel" aria-label="Тараканья тропа">
+          <div class="rail-head">
+            <div>
+              <span class="rail-kicker"><i class="live-dot"></i>Тараканья тропа</span>
+              <h2 id="railStatus">Нажми — и лента понесётся</h2>
+            </div>
+            <button class="skip-btn" id="openingSkipBtn" type="button" hidden>
+              <svg class="icon"><use href="#i-skip" /></svg>
+              Пропустить
+            </button>
+          </div>
+          <div class="rail-viewport" id="railViewport">
+            <span class="rail-backlight" aria-hidden="true"></span>
+            <div class="rail-track" id="railTrack"></div>
+            <div class="rail-marker" aria-hidden="true">
+              <span class="marker-tip marker-tip--top"></span>
+              <span class="marker-beam"></span>
+              <span class="marker-badge">TC</span>
+              <span class="marker-tip marker-tip--bottom"></span>
+            </div>
+            <span class="rail-fade rail-fade--left" aria-hidden="true"></span>
+            <span class="rail-fade rail-fade--right" aria-hidden="true"></span>
+          </div>
+          <div class="rail-foot">
+            <div class="rail-legend" aria-hidden="true">
+              <span><i class="rarity-dot rarity-dot--milspec"></i>Mil-Spec</span>
+              <span><i class="rarity-dot rarity-dot--restricted"></i>Restricted</span>
+              <span><i class="rarity-dot rarity-dot--classified"></i>Classified</span>
+              <span><i class="rarity-dot rarity-dot--covert"></i>Covert</span>
+              <span><i class="rarity-dot rarity-dot--rare"></i>Rare Special</span>
+            </div>
+            <span class="rail-hint" id="railHint">Метка остановится на твоём дропе</span>
+          </div>
+        </section>
+      </main>
+
+      <footer class="opening-controls">
+        <div class="opening-price">
+          <span>Цена вскрытия</span>
+          <strong id="openingPrice">380 Ж</strong>
+        </div>
+        <button class="btn btn-spin" id="openingSpinBtn" type="button">
+          <span class="spin-btn-icon" aria-hidden="true"><svg class="icon"><use href="#i-cube" /></svg></span>
+          <span class="spin-btn-copy">
+            <strong id="openingSpinLabel">Вскрыть кейс</strong>
+            <small id="openingSpinSub">один клик — один дроп</small>
+          </span>
+          <span class="spin-btn-arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow" /></svg></span>
+        </button>
+        <div class="opening-fineprint">
+          <span>Шансы как в CS:GO. Это симулятор.</span>
+          <button class="text-link text-link--small" type="button" data-open-odds>Все шансы <svg class="icon"><use href="#i-arrow" /></svg></button>
+        </div>
+      </footer>
+
+      <div class="result-layer" id="resultLayer" hidden>
+        <div class="result-card" id="resultCard" tabindex="-1">
+          <div class="result-card-top">
+            <span class="result-eyebrow" id="resultEyebrow">Новый трофей</span>
+            <span class="result-number" id="resultNumber">Дроп #0001</span>
+          </div>
+          <div class="result-art">
+            <span class="result-art-rays" aria-hidden="true"></span>
+            <span class="result-art-glow" aria-hidden="true"></span>
+            <img id="resultImage" alt="" width="1024" height="768" />
+          </div>
+          <div class="result-copy">
+            <span class="result-rarity" id="resultRarity">Covert</span>
+            <h2 id="resultName">AK-47 | Nightwish</h2>
+            <p id="resultNote">Тараканья тропа привела тебя к редкому трофею.</p>
+          </div>
+          <div class="result-meta">
+            <div><span>Оценка</span><strong id="resultPrice">2 950 Ж</strong></div>
+            <div><span>Шанс</span><strong id="resultChance">0,32%</strong></div>
+            <div><span>Кейс</span><strong id="resultCase">Dreams &amp; Nightmares</strong></div>
+          </div>
+          <div class="result-actions">
+            <button class="btn btn-primary btn-lg" id="resultKeep" type="button">В коллекцию <svg class="icon"><use href="#i-bag" /></svg></button>
+            <button class="btn btn-secondary btn-lg" id="resultAgain" type="button">Ещё раз</button>
+            <button class="round-btn result-share" id="resultShare" type="button" aria-label="Скопировать текст о дропе" title="Поделиться дропом">
+              <svg class="icon"><use href="#i-share" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= МОДАЛЬНЫЕ ОКНА ================= -->
+    <div class="modal-layer" id="modalLayer" hidden>
+      <div class="modal-backdrop" data-modal-close></div>
+      <div class="modal-card" id="modalCard" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+        <button class="round-btn modal-close" type="button" data-modal-close aria-label="Закрыть окно">
+          <svg class="icon"><use href="#i-close" /></svg>
+        </button>
+        <div class="modal-content" id="modalContent"></div>
+      </div>
+    </div>
+
+    <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+    <canvas class="fx-canvas" id="fxCanvas" aria-hidden="true"></canvas>
+
+    <noscript>
+      <div class="noscript">Для работы TarakanCase нужен JavaScript. Включи его — и Рокки покажет, где лежат скины.</div>
+    </noscript>
+
+    <script>
+      // ES-модули не работают по file://. Если файл открыли двойным кликом,
+      // показываем понятную инструкцию вместо молчаливо неработающего сайта.
+      (function () {
+        if (window.location.protocol !== 'file:') return;
+        window.addEventListener('DOMContentLoaded', function () {
+          var box = document.createElement('div');
+          box.className = 'file-warning';
+          box.setAttribute('role', 'alert');
+          box.innerHTML =
+            '<strong>Остался один шаг: запусти локальный сервер.</strong>' +
+            '<span>Браузер не загружает ES-модули по адресу file://. Открой терминал в папке проекта и выполни:</span>' +
+            '<div class="file-warning-code"><code>node serve.mjs</code> или <code>python -m http.server 8787</code></div>' +
+            '<span>Затем открой <b>http://127.0.0.1:8787</b>. Подробности — в README.md.</span>';
+          document.body.appendChild(box);
+        });
+      })();
+    </script>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

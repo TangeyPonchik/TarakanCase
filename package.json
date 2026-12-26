@@ -1,0 +1,14 @@
+{
+  "name": "tarakancase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TarakanCase — яркий фанатский симулятор открытия кейсов CS:GO на чистом HTML/CSS/JS",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node --check js/data.js && node --check js/store.js && node --check js/audio.js && node --check js/fx.js && node --check js/app.js && node --check serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
