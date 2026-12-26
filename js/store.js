@@ -4,7 +4,7 @@ import {
   RARITIES,
   RARITY_ORDER,
   RARITY_WEIGHT_TOTAL,
-} from './data.js';
+} from './data.js?v=1.0.1';
 
 export const STORAGE_KEY = 'tarakancase.profile.v1';
 export const START_BALANCE = 3000;

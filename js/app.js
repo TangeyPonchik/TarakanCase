@@ -4,10 +4,10 @@ import {
   ITEM_BY_ID,
   RARITIES,
   RARITY_ORDER,
-} from './data.js';
-import * as store from './store.js';
-import { audio } from './audio.js';
-import { createFx } from './fx.js';
+} from './data.js?v=1.0.1';
+import * as store from './store.js?v=1.0.1';
+import { audio } from './audio.js?v=1.0.1';
+import { createFx } from './fx.js?v=1.0.1';
 
 /* ==========================================================================
    Утилиты
